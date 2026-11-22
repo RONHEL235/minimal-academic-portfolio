@@ -28,7 +28,7 @@ export default function Home() {
           </div>
 
           {/* IMAGE CAPTION */}
-          <figcaption className="mt-2 text-xs italic text-center text-neutral-500 dark:text-neutral-400">
+          <figcaption className="mt-2 text-xs italic text-left text-neutral-500 dark:text-neutral-400">
             Figure 1: Daily Motto
           </figcaption>
         </figure>
