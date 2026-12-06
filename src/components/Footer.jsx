@@ -16,6 +16,10 @@ export default function Footer() {
       href: "https://substack.com/@veronicaaaaaaaaaaa?r=510ct5&utm_campaign=profile&utm_medium=profile-page",
     },
     {
+      label: "Strava",
+      href: "https://strava.app.link/W2XrA9j8D8b",
+    },
+    {
       label: "Email",
       href: "mailto:roneehelepi70@gmail.com",
     },
@@ -27,7 +31,7 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-4 py-8 text-sm">
 
           {/* SOCIAL LINKS */}
-          <div className="flex flex-wrap items-center justify-center gap-6">
+          <div className="flex flex-row flex-wrap items-center justify-center gap-6">
             {links.map(({ label, href }) => (
               <a
                 key={label}
@@ -47,7 +51,7 @@ export default function Footer() {
 
           {/* COPYRIGHT */}
           <div className="flex items-center justify-center gap-1.5 text-neutral-500 dark:text-neutral-500">
-            <span>© 2026 Ronee Helepi</span>
+            <span>© Ronee Helepi 2026</span>
 
             <Heart
               size={16}
