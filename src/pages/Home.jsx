@@ -107,7 +107,7 @@ export default function Home() {
               </div>
 
               <div className="mt-2 max-w-2xl text-neutral-700 dark:text-neutral-400">
-                Ongoing: She's funny 
+                Ongoing: She's , almost done with the book 
               </div>
             </li>
           ))}
