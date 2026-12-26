@@ -103,8 +103,13 @@ export default function Home() {
             {
               title:
                 "Studying: How language shapes understanding, how technology influences human interaction, and how software systems transform ideas into practical solutions.",
-              status: "In Progress: Life-long learning.",
+              status: "In Progress: Life-Long Learning.",
             },
+            {
+              title:
+                "Drivers License: Code 10",
+              status: "Completed: My test instructor was so strict and mean :/",
+            }
           ].map((activity, i) => (
             <li key={i}>
               <div className="mt-4 max-w-2xl font-medium text-neutral-700 dark:text-neutral-400">
