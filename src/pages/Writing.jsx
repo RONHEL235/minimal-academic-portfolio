@@ -38,10 +38,10 @@ export default function Writing() {
         className="
           prose prose-neutral
           max-w-none
-          text-neutral-900
-          prose-p:!text-neutral-800
-          prose-headings:!text-neutral-900
-          prose-strong:!text-neutral-900
+          text-black
+          prose-p:!text-black
+          prose-headings:!text-black
+          prose-strong:!text-black
           dark:prose-invert
           dark:text-neutral-100
           dark:prose-p:!text-neutral-300
