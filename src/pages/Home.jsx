@@ -89,7 +89,7 @@ export default function Home() {
           {[
             {
               title:
-                "BSc IT(Software Engineering) Graduand: Exploring software engineering, backend development, and the design of intelligent systems",
+                "BSc IT (Software Engineering) Graduand: Exploring software engineering, backend development, and the design of intelligent systems",
               status: "Completed: Mom is happy now.",
             },
             {
