@@ -89,21 +89,21 @@ export default function Home() {
           {[
             {
               title:
-                "Final-Year IT Student: Exploring software engineering, backend development, and the design of intelligent systems",
-              status: "Ongoing",
+                "BSc IT(Software Engineering) Graduand: Exploring software engineering, backend development, and the design of intelligent systems",
+              status: "Completed: Mom is happy now.",
             },
             {
               title: "Reading: White Teeth by Zadie Smith",
-              status: "Completed",
+              status: "Completed: She is funny.",
             },
             {
               title: "Writing: Short-form reflections and essays.",
-              status: "Ongoing",
+              status: "Ongoing: 'Dear Diary'",
             },
             {
               title:
                 "Studying: How language shapes understanding, how technology influences human interaction, and how software systems transform ideas into practical solutions.",
-              status: "In Progress",
+              status: "In Progress: Life-long learning.",
             },
           ].map((activity, i) => (
             <li key={i}>
