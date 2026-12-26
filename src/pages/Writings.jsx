@@ -19,7 +19,7 @@ export default function Writings() {
       {/* HEADER */}
       <section>
         <h1 className="text-2xl font-semibold text-neutral-700 dark:text-neutral-200">
-          Research & Writings
+          Research & Writings & Banter
         </h1>
 
         {/* LITERARY QUOTATION */}
