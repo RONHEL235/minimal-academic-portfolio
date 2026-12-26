@@ -30,7 +30,7 @@ export default function Writings() {
           </h2>
 
           <p className="text-sm text-neutral-500 dark:text-neutral-400">
-            — Ronee Helepi,{" "}
+            — Ronee Helepi{" "}
             (2026)
           </p>
         </div>
