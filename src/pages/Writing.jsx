@@ -33,12 +33,14 @@ export default function Writing() {
 
       {/* CONTENT */}
       <section className="
-    prose prose-neutral
-    dark:prose-invert
-    dark:prose-p:text-neutral-300
-    dark:prose-headings:text-neutral-100
-    max-w-none
-  ">
+        prose prose-neutral
+        prose-p:text-neutral-800
+        prose-headings:text-neutral-900
+        dark:prose-invert
+        dark:prose-p:text-neutral-300
+        dark:prose-headings:text-neutral-100
+        max-w-none
+      ">
         {writing.content.split("\n\n").map((block, i) => {
           if (block.startsWith("## ")) {
             const id = block
