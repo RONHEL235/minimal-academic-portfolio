@@ -1,5 +1,67 @@
 
+import { useState, useEffect } from "react";
+
+const initialActivities = [
+  {
+    id: 1,
+    title:
+      "Final-Year IT Student: Exploring software engineering, backend development, and the design of intelligent systems",
+    status: "Finished",
+  },
+  {
+    id: 2,
+    title: "Reading: White Teeth by Zadie Smith",
+    status: "Finished",
+  },
+  {
+    id: 3,
+    title: "Writing: Short-form reflections and essays.",
+    status: "Finished",
+  },
+  {
+    id: 4,
+    title:
+      "Studying: How language shapes understanding, how technology influences human interaction, and how software systems transform ideas into practical solutions.",
+    status: "Finished",
+  },
+];
+
+const statusOptions = [
+  "Not Started",
+  "Ongoing",
+  "In Progress",
+  "Completed",
+  "Finished",
+  "On Hold",
+];
+
 export default function Home() {
+  const [activities, setActivities] = useState(() => {
+    try {
+      const saved = localStorage.getItem("homeActivities");
+      return saved ? JSON.parse(saved) : initialActivities;
+    } catch {
+      return initialActivities;
+    }
+  });
+
+  useEffect(() => {
+    localStorage.setItem(
+      "homeActivities",
+      JSON.stringify(activities)
+    );
+  }, [activities]);
+
+  const updateStatus = (id, newStatus) => {
+    setActivities((prev) =>
+      prev.map((activity) =>
+        activity.id === id
+          ? { ...activity, status: newStatus }
+          : activity
+      )
+    );
+  };
+
   return (
     <div className="space-y-20">
       {/* HERO */}
@@ -94,20 +156,46 @@ export default function Home() {
           Recent Activity
         </h2>
 
-        <ul className="space-y-6 mt-4 max-w-2xl text-neutral-700 dark:text-neutral-400">
-          {[
-            "Final-Year IT Student: Exploring software engineering, backend development, and the design of intelligent systems",
-            "Reading: White Teeth by Zadie Smith",
-            "Writing: Short-form reflections and essays.",
-            "Studying: How language shapes understanding, how technology influences human interaction, and how software systems transform ideas into practical solutions.",
-          ].map((item, i) => (
-            <li key={i}>
-              <div className="mt-4 max-w-2xl font-medium text-neutral-700 dark:text-neutral-400">
-                {item}
+        <ul className="space-y-6 mt-4 max-w-2xl">
+          {activities.map((activity) => (
+            <li key={activity.id}>
+              <div className="mt-4 font-medium text-neutral-700 dark:text-neutral-400">
+                {activity.title}
               </div>
 
-              <div className="mt-2 max-w-2xl text-neutral-700 dark:text-neutral-400">
-                Finished
+              {/* ACTIVITY STATUS */}
+              <div className="mt-2 flex items-center gap-3">
+                <select
+                  value={activity.status}
+                  onChange={(e) =>
+                    updateStatus(activity.id, e.target.value)
+                  }
+                  aria-label={`Update status for ${activity.title}`}
+                  className="
+                    px-2 py-1
+                    text-sm
+                    rounded-md
+                    border border-neutral-300
+                    bg-transparent
+                    text-neutral-700
+                    dark:border-neutral-700
+                    dark:text-neutral-300
+                    focus:outline-none
+                    focus:ring-1
+                    focus:ring-neutral-500
+                    cursor-pointer
+                  "
+                >
+                  {statusOptions.map((status) => (
+                    <option
+                      key={status}
+                      value={status}
+                      className="bg-white text-black dark:bg-neutral-900 dark:text-white"
+                    >
+                      {status}
+                    </option>
+                  ))}
+                </select>
               </div>
             </li>
           ))}
