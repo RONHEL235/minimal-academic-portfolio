@@ -103,7 +103,7 @@ export default function Home() {
             {
               title:
                 "Studying: How language shapes understanding, how technology influences human interaction, and how software systems transform ideas into practical solutions.",
-              status: "In Progress: Life-Long Learning.",
+              status: "In Progress: Lifelong Learning.",
             },
             {
               title:
