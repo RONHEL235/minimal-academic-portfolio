@@ -35,34 +35,36 @@ export default function Writing() {
 
       {/* CONTENT */}
       <section className="prose prose-neutral dark:prose-invert max-w-none">
-        {writing.content.split("\n\n").map((block, i) => {
-          if (block.startsWith("## ")) {
-            const heading = block.replace("## ", "");
+        {writing.content
+          .split(/\n\s*\n/)
+          .map((block, i) => {
+            if (block.startsWith("## ")) {
+              const heading = block.replace("## ", "");
 
-            const id = heading
-              .toLowerCase()
-              .replace(/\s+/g, "-");
+              const id = heading
+                .toLowerCase()
+                .replace(/\s+/g, "-");
+
+              return (
+                <h2
+                  key={i}
+                  id={id}
+                  className="!text-black dark:!text-neutral-100"
+                >
+                  {heading}
+                </h2>
+              );
+            }
 
             return (
-              <h2
+              <p
                 key={i}
-                id={id}
-                className="!text-black dark:!text-neutral-100"
+                className="!text-black dark:!text-neutral-300 whitespace-pre-line"
               >
-                {heading}
-              </h2>
+                {block}
+              </p>
             );
-          }
-
-          return (
-            <p
-              key={i}
-              className="!text-black dark:!text-neutral-300"
-            >
-              {block}
-            </p>
-          );
-        })}
+          })}
       </section>
     </article>
   );
