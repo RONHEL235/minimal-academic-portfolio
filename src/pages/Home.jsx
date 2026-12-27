@@ -89,7 +89,7 @@ export default function Home() {
           {[
             {
               title:
-                "BSc IT (Software Engineering) Graduand: Exploring software engineering, backend development, and the design of intelligent systems",
+                "BSc IT (Software Engineering) Graduand: Explored software engineering, and the design of backend systems",
               status: "Completed: Mom is happy now.",
             },
             {
@@ -102,7 +102,7 @@ export default function Home() {
             },
             {
               title:
-                "Studying: How language shapes understanding, how technology influences human interaction, and how software systems transform ideas into practical solutions.",
+                "Studying: How language shapes understanding, and how software systems transform ideas into practical solutions.",
               status: "In Progress: Lifelong Learning.",
             },
             {
