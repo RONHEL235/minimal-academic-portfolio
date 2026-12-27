@@ -93,7 +93,7 @@ export default function Home() {
               status: "Completed: Mom is happy now.",
             },
             {
-              title: "Reading: White Teeth by Zadie Smith",
+              title: "Read: White Teeth by Zadie Smith",
               status: "Completed: She is funny.",
             },
             {
