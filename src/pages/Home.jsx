@@ -94,7 +94,7 @@ export default function Home() {
             },
             {
               title: "Read: White Teeth by Zadie Smith",
-              status: "Completed: She is funny.",
+              status: "Completed: She's funny.",
             },
             {
               title: "Writing: Short-form reflections and essays.",
