@@ -108,7 +108,7 @@ export default function Home() {
             {
               title:
                 "Drivers License: Code 10",
-              status: "Completed: My test instructor was so strict and mean :/",
+              status: "Completed: The test instructor was so strict and mean :/",
             }
           ].map((activity, i) => (
             <li key={i}>
